@@ -12,7 +12,7 @@
 <h2 align="center">Hey 👋 What's Up? I'm Wellington Siqueira Porto.</h2>
 
 <div align="center">
-  <a href="https://wellingtonspdev.github.io/Portifolio/" target="_blank">
+  <a href="https://wellingtonsp.uk/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Portfólio&logo=googlechrome&label=&color=4285F4&logoColor=white&style=for-the-badge" height="25" alt="portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/wellingtonsp-dev" target="_blank">
@@ -45,6 +45,40 @@ Desenvolvedor de Software Júnior em formação pela **FATEC Itaquera** (Tecnolo
 
 ## ✦ Projetos em Destaque
 
+### 🎬 VICE CUT AI | Automação de vídeo com IA / AI-powered video automation
+
+**PT:** Evoluí o PeakCut, base open source sob licença MIT, para automatizar a produção de clipes. Implementei roteamento de modelos por tarefa no OpenRouter para análise de transcrições e seleção de trechos.
+
+**EN:** Extended the MIT-licensed PeakCut project to automate clip production. Implemented task-based model routing through OpenRouter for transcript analysis and clip selection.
+
+🔗 [Código / Source](https://github.com/wellingtonspdev/WSP_CUT) · [Roteamento de modelos / Model routing](https://github.com/wellingtonspdev/WSP_CUT/commit/74cc65be8bd7fd3424031d152b7c024167a905f0)
+
+---
+
+### 💈 Smart Barber | API de agendamento / Booking API
+
+**PT:** No backend da plataforma, corrigi a regra para excluir agendamentos cancelados das listas e dos totais padrão sem apagar o histórico. Acrescentei um teste de regressão para proteger esse comportamento.
+
+**EN:** Updated the platform's backend to exclude canceled bookings from default lists and totals without deleting historical records. Added a regression test to preserve that behavior.
+
+🔗 [Código / Source](https://github.com/Proj-Smart-Barber/api) · [Regra e teste / Rule and test](https://github.com/Proj-Smart-Barber/api/commit/621266bd4d8fad1f2d5b6847cf2ba46fbecbf4e2)
+
+---
+
+### 💰 WSP Finance | Projeto Autoral · Em Desenvolvimento
+`Node.js` · `TypeScript` · `Express` · `Prisma` · `PostgreSQL` · `React` · `Telegram API`
+
+Projeto **autoral e individual** de gestão financeira e automação de rotinas para pequenos negócios, em desenvolvimento incremental. Sou o único desenvolvedor.
+- **Backend e frontend:** APIs REST com Express, modelagem com Prisma, integrações com Telegram, testes e depuração.
+- **Caso técnico:** Investigação de transação que era persistida corretamente mas não atualizava o dashboard — a correção envolveu logs, Swagger, banco de dados, API e frontend para alinhar o fluxo de sincronização.
+- **Aprendizado:** Uso de checklists de impacto antes de considerar alterações concluídas, considerando todos os pontos de integração.
+
+**EN:** An independent finance and automation project for small businesses. I traced a dashboard refresh problem through the database, API and frontend to fix the synchronization flow.
+
+🔗 [Código / Source](https://github.com/wellingtonspdev/WSP-Finance)
+
+---
+
 ### 🌐 Portfólio Profissional | Projeto Autoral
 `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Three.js` · `Framer Motion` · `i18n` · `SEO`
 
@@ -53,7 +87,7 @@ Projeto autoral criado para transformar projetos, experiência, formação e pes
 - **Desenvolvimento completo:** Implementei interfaces responsivas, animações Framer Motion, elementos 3D com Three.js (carregamento adiado), carrosséis de screenshots e fundo 3D interativo.
 - **SEO técnico e internacionalização:** Suporte a português e inglês, metadados por idioma, JSON-LD, Open Graph, sitemap, páginas pré-renderizadas e deploy automatizado via GitHub Actions no GitHub Pages.
 
-🔗 [Código](https://github.com/wellingtonspdev/Portifolio) · [Portfólio online](https://wellingtonspdev.github.io/Portifolio/)
+🔗 [Código](https://github.com/wellingtonspdev/Portifolio) · [Portfólio online](https://wellingtonsp.uk/)
 
 ---
 
@@ -66,16 +100,6 @@ Estágio voluntário de 60 horas na FATEC Itaquera, modernizando um sistema lega
 - **Documentação e entrega:** Docker Compose, documentação pública de execução, organização de issues com Kanban, testes funcionais e validação final.
 
 🔗 [Código](https://github.com/wellingtonspdev/reserva-laboratorios-fatec)
-
----
-
-### 💰 WSP Finance | Projeto Autoral · Em Desenvolvimento
-`Node.js` · `TypeScript` · `Express` · `Prisma` · `PostgreSQL` · `React` · `Telegram API`
-
-Projeto **autoral e individual** de gestão financeira e automação de rotinas para pequenos negócios, em desenvolvimento incremental. Sou o único desenvolvedor.
-- **Backend e frontend:** APIs REST com Express, modelagem com Prisma, integrações com Telegram, testes e depuração.
-- **Caso técnico:** Investigação de transação que era persistida corretamente mas não atualizava o dashboard — a correção envolveu logs, Swagger, banco de dados, API e frontend para alinhar o fluxo de sincronização.
-- **Aprendizado:** Uso de checklists de impacto antes de considerar alterações concluídas, considerando todos os pontos de integração.
 
 ---
 
