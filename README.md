@@ -65,6 +65,27 @@ Desenvolvedor de Software Júnior em formação pela **FATEC Itaquera** (Tecnolo
 
 ---
 
+### 🎓 Carteirinha Digital FATEC | Identidade acadêmica / Digital campus ID
+`NestJS` · `TypeScript` · `Prisma` · `PostgreSQL` · `Frontend` · `QA`
+
+**PT:** No segundo estágio institucional (setembro a dezembro de 2026), fui convidado após o trabalho na modernização das reservas de laboratórios. Participei da concepção, desenvolvimento e validação das novas funcionalidades, especialmente do módulo de carteirinhas de funcionários e da evolução dos fluxos de alunos e secretaria. Atuei transversalmente no backend, frontend e controle de qualidade.
+
+**EN:** During my second institutional internship (September–December 2026), I contributed to feature design, backend and frontend development, and quality assurance, including the employee ID module and improvements to student and administrative workflows.
+
+🔗 [Case técnico / Technical case](https://wellingtonsp.uk/projetos/carteirinha-digital/)
+
+---
+
+### 🔧 ToolLoop | API transacional / Transactional backend
+`Node.js` · `TypeScript` · `NestJS` · `Prisma` · `PostgreSQL` · `Docker` · `GitHub Actions`
+
+**PT:** MVP autoral de empréstimo de ferramentas físicas que explora consistência sob concorrência, prevenção de reservas duplicadas, idempotência HTTP e processamento assíncrono resiliente com Transactional Outbox, leases e tokens de fencing. O objetivo é demonstrar engenharia backend confiável, não apenas um CRUD.
+
+**EN:** A backend MVP for tool loans, demonstrating transactional consistency under concurrency, prevention of duplicate reservations, HTTP idempotency and resilient asynchronous processing with a transactional outbox, leases and fencing tokens.
+
+🔗 [Código / Source](https://github.com/wellingtonspdev/ToolLoop) · [Case técnico / Technical case](https://wellingtonsp.uk/projetos/toolloop/)
+
+---
 ### 💰 WSP Finance | Projeto Autoral · Em Desenvolvimento
 `Node.js` · `TypeScript` · `Express` · `Prisma` · `PostgreSQL` · `React` · `Telegram API`
 
@@ -85,7 +106,7 @@ Projeto **autoral e individual** de gestão financeira e automação de rotinas 
 Projeto autoral criado para transformar projetos, experiência, formação e pesquisa em cases técnicos navegáveis, bilíngues e prontos para avaliação por recrutadores.
 - **Idealização e arquitetura:** Projetei a estrutura de componentes, o conteúdo profissional, a identidade visual, a experiência de navegação, a descoberta e a publicação.
 - **Desenvolvimento completo:** Implementei interfaces responsivas, animações Framer Motion, elementos 3D com Three.js (carregamento adiado), carrosséis de screenshots e fundo 3D interativo.
-- **SEO técnico e internacionalização:** Suporte a português e inglês, metadados por idioma, JSON-LD, Open Graph, sitemap, páginas pré-renderizadas e deploy automatizado via GitHub Actions no GitHub Pages.
+- **SEO técnico e internacionalização:** Suporte a português e inglês, metadados por idioma, JSON-LD, Open Graph, sitemap, páginas pré-renderizadas e deploy automatizado na Vercel e validação com GitHub Actions.
 
 🔗 [Código](https://github.com/wellingtonspdev/Portifolio) · [Portfólio online](https://wellingtonsp.uk/)
 
@@ -134,6 +155,8 @@ Pesquisa aplicada à caracterização de amostras de solo com metodologia Speckl
 - **Eventos científicos relacionados à pesquisa:** 27º SICT-FATEC-SP · VII SICT-CPS/CNPq · CONIC-SEMESP 2025
 - **Comunicação científica:** Apresentação pessoal dos resultados da pesquisa em dois simpósios.
 - **Posicionamento:** Pesquisa aplicada, dados e algoritmos de busca — não Machine Learning avançado.
+
+🔗 [Publicação científica / Published paper](https://publicacoescgesg.cps.sp.gov.br/sict/article/view/768)
 
 ---
 
